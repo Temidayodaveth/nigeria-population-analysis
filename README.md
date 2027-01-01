@@ -28,3 +28,4 @@ This project explores how Nigeria's population has changed from 1960 to 2025 usi
 
 **Adeosun Kehinde David**  
 Data Analyst
+[View my CV](adeosun-kehinde-david-cv.pdf)
