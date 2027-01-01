@@ -1,31 +1,74 @@
 # Nigeria Population Analysis (1960–2025)
 
-66 years of World Bank data analysed with Excel, SQL, Python and Power BI.
+![Python](https://img.shields.io/badge/Python-Data%20Analysis-blue)
+![SQL](https://img.shields.io/badge/SQL-Queries-green)
+![Excel](https://img.shields.io/badge/Excel-Analysis-success)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow)
+![Status](https://img.shields.io/badge/Status-Portfolio%20Project-brightgreen)
 
-## Overview
+A data analysis of **66 years of Nigeria population data (1960–2025)**, using World Bank data, to understand how fast the population is growing, how growth is slowing, and how the working-age share is changing.
 
-This project explores how Nigeria's population has changed from 1960 to 2025 using World Bank data. Over that period, Nigeria's population grew **5.3x** to **237.5 million**, while annual population growth slowed from **3.12% in 1980** to **2.06% in 2025**. The working-age population now accounts for **56.4%** of the total population, highlighting both the scale of Nigeria's demographic change and the importance of planning for jobs, services and infrastructure.
+## Key findings
 
-## Tools Used
+- Nigeria's population grew **5.3×** over the period, reaching **237.5 million in 2025**.
+- Annual population growth slowed from **3.12% in 1980** to **2.06% in 2025**.
+- The working-age share rose to **56.4%**, pointing to a growing labour force and a demographic opportunity — if jobs and skills keep pace.
 
-- **Excel** — data cleaning, exploration and summary analysis
-- **SQL** — querying, filtering and aggregating population indicators
-- **Python** — data analysis and visualisation
-- **Power BI** — interactive dashboards and reporting
+## Visuals
 
-## Key Findings
+![Population growth rate decline](visuals/growth_rate_decline.png)
 
-- Nigeria's population grew **5.3x** between 1960 and 2025, reaching **237.5 million**.
-- Annual population growth has slowed, falling from **3.12% in 1980** to **2.06% in 2025**.
-- The working-age share of the population is **56.4%**, underlining the size of Nigeria's potential workforce.
-- Even as growth slows, continued population increase means sustained demand for education, healthcare, housing and employment.
+![Population scale](visuals/population_scale.png)
 
-## Data Source
+> Charts in this repo are built only from the headline figures stated above. They are illustrative summaries, not a full yearly series. See `data/README-data.md` for source and method.
 
-- **World Bank** — Nigeria population indicators, 1960–2025.
+## Tools used
+
+| Tool | Use |
+|---|---|
+| Excel | Cleaning, checks, summary tables |
+| SQL | Filtering, growth calculations, period comparisons |
+| Python (pandas, matplotlib) | Analysis and charts — see `analysis/` |
+| Power BI | Dashboard and presentation |
+
+## Repository structure
+
+```text
+.
+├── README.md
+├── adeosun-kehinde-david-cv.pdf
+├── analysis/
+│   └── nigeria_population_analysis.py
+├── sql/
+│   └── population_queries.sql
+├── data/
+│   └── README-data.md
+└── visuals/
+    ├── growth_rate_decline.png
+    └── population_scale.png
+```
+
+## How to run the Python analysis
+
+```bash
+pip install pandas matplotlib
+python analysis/nigeria_population_analysis.py
+```
+
+The script expects a World Bank-style CSV (see `data/README-data.md`). If no CSV is present, it runs on the headline figures stated in this README and regenerates the summary charts.
+
+## Data source
+
+World Bank population indicators for Nigeria. Method, indicators and limitations are documented in [`data/README-data.md`](data/README-data.md). No raw dataset is redistributed in this repository.
 
 ## Author
 
-**Adeosun Kehinde David**  
-Data Analyst
-[View my CV](adeosun-kehinde-david-cv.pdf)
+**Adeosun Kehinde David** — Data Analyst  
+Federal University of Technology and Environmental Sciences (FUTES), Iyin-Ekiti  
+Excel · SQL · Python · Power BI
+
+📄 [View my CV](adeosun-kehinde-david-cv.pdf)
+
+## License
+
+MIT — see [LICENSE](LICENSE).
