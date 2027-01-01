@@ -81,3 +81,4 @@ MIT — see [LICENSE](LICENSE).
 - **GitHub:** [Temidayodaveth](https://github.com/Temidayodaveth)
 - **Email:** [adeosundavid09@gmail.com](mailto:adeosundavid09@gmail.com)
 - **Instagram:** [@teemabcoza](https://www.instagram.com/teemabcoza/)
+- **X:** [@DavidAdeos78786](https://x.com/DavidAdeos78786)
