@@ -80,4 +80,4 @@ MIT — see [LICENSE](LICENSE).
 - **YouTube:** [AI With David](https://www.youtube.com/@AIWithDavidNG)
 - **GitHub:** [Temidayodaveth](https://github.com/Temidayodaveth)
 - **Email:** [adeosundavid09@gmail.com](mailto:adeosundavid09@gmail.com)
-- **Instagram:** [@teembcoza](https://www.instagram.com/teembcoza/)
+- **Instagram:** [@teemabcoza](https://www.instagram.com/teemabcoza/)
