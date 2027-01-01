@@ -72,3 +72,11 @@ Excel · SQL · Python · Power BI
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+## Connect
+
+- **LinkedIn:** [David Adeosun](https://www.linkedin.com/in/david-adeosun-38557212a)
+- **YouTube:** [AI With David](https://www.youtube.com/@AIWithDavidNG)
+- **GitHub:** [Temidayodaveth](https://github.com/Temidayodaveth)
+- **Email:** [adeosundavid09@gmail.com](mailto:adeosundavid09@gmail.com)
